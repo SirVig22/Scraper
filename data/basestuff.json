@@ -1,0 +1,5 @@
+{
+    "searchstuff": ["Ryzen+5+3600", "Hibás+laptopok", "16GB+DDR4"],
+    "base_url": "https://hardverapro.hu/aprok/keres.php?stext=",
+    "base_offset": "&offset=0"
+}
